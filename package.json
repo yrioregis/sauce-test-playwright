@@ -1,0 +1,20 @@
+{
+  "name": "sauce-test-playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "gravar": "npx playwright codegen https://www.saucedemo.com/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  }
+}
